@@ -10,6 +10,8 @@ CPU 2.4GHzで計算した結果を記述します。
   * 3.4 sec
 * node
   * 1.5 sec
+* php
+  * 16.6 sec
 * python
   * 63.9 sec
 
